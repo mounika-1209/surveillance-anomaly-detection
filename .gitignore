@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment & Secrets
+.env
+*.env
+
+# Model weights (too large)
+*.pth
+*.pt
+*.pkl
+*.h5
+
+# Large media files
+*.mp4
+*.avi
+*.mov
+demo_videos/
+outputs/
+
+# Dataset
+*.tif
+*.tiff
+UCSD_Anomaly_Dataset*/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temp
+temp/
+static/
